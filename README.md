@@ -392,6 +392,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
 - [HeyGen](https://app.heygen.com/) - Turn scripts into talking videos with customizable AI avatars in minutes.
 - [Affogato](https://affogato.ai/) - Create AI-generated product video ads for TikTok, Reels, and Shorts.
+- [VibeAha](https://vibeaha.com/ai-talking-photo) - Turn still portraits and photos into natural lip-synced talking videos in your browser with custom text or MP3/WAV audio.
 
 ### Animation
 
